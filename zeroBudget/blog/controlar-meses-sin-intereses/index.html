@@ -156,7 +156,7 @@ function calc(){
  var pe=$('c-precio');pe.style.width=Math.max(2,pe.value.length+1)+'ch';var p=parseFloat(pe.value.replace(/[^0-9.]/g,'')),c=parseInt($('c-corte').value,10),q=(f.value||'').split('-');
  if(!(p>0)||!(c>=1&&c<=31)||q.length!==3){['o-mes','o-ini','o-fin'].forEach(function(i){$(i).textContent='—'});$('o-mes-s').textContent='';$('o-list').innerHTML='';return;}
  var y=+q[0],m=+q[1]-1,d=+q[2],first=cut(y,m,c);if(d>first.getDate())first=cut(y,m+1,c);
- var cents=Math.round(p*100),each=Math.floor(cents/n),lastAmt=cents-each*(n-1);
+ var cents=Math.round(p*100),each=Math.round(cents/n),lastAmt=cents-each*(n-1);
  $('o-mes').textContent=money.format(each/100);
  var days=Math.round((first-new Date(t.getFullYear(),t.getMonth(),t.getDate()))/864e5);
  $('o-mes-s').innerHTML=n+' mensualidades'+(days>=0?' · primera <em>'+(days===0?'hoy':'en '+days+' días')+'</em>':'');
