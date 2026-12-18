@@ -21,22 +21,42 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Meses sin intereses: cómo funcionan y cómo llevar la cuenta", "description": "Cómo funcionan los meses sin intereses en México, cómo saber si una compra aplica, MSI en compras en línea, qué pasa si no pagas y una calculadora de mensualidades.", "inLanguage": "es", "datePublished": "2026-10-12", "dateModified": "2026-12-18", "author": {"@type": "Organization", "name": "Araniosoft", "url": "https://araniosoft.com"}, "publisher": {"@type": "Organization", "name": "Araniosoft", "url": "https://araniosoft.com"}, "mainEntityOfPage": "https://araniosoft.com/zeroBudget/blog/controlar-meses-sin-intereses/"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Cómo funcionan los meses sin intereses?", "acceptedAnswer": {"@type": "Answer", "text": "Pagas el precio de una compra en mensualidades iguales con tu tarjeta de crédito, sin intereses, mientras cubras cada mes el pago para no generar intereses. Al comprar, el banco aparta el total de tu línea de crédito y la va liberando conforme pagas."}}, {"@type": "Question", "name": "¿Cómo sé si una compra aplica a meses sin intereses?", "acceptedAnswer": {"@type": "Answer", "text": "La tienda anuncia la promoción con los bancos y plazos que participan y casi siempre pide un monto mínimo. Al pagar en terminal o en línea te ofrecen elegir el plazo; si no aparece la opción, la compra se cobra de contado. Después, tu estado de cuenta la muestra como compra a meses."}}, {"@type": "Question", "name": "¿Cómo funcionan los meses sin intereses en compras en línea?", "acceptedAnswer": {"@type": "Answer", "text": "Al pagar con una tarjeta de crédito participante, la página muestra los plazos disponibles. Elige uno antes de confirmar. Si pagas con tarjeta de débito o tu banco no participa, normalmente no aparece la opción."}}, {"@type": "Question", "name": "¿Cuándo se cobra la primera mensualidad?", "acceptedAnswer": {"@type": "Answer", "text": "En el estado de cuenta del primer corte después de la compra. Si compras justo después del corte, la primera mensualidad tarda casi un mes en aparecer."}}, {"@type": "Question", "name": "¿Qué pasa si no pago una mensualidad?", "acceptedAnswer": {"@type": "Answer", "text": "Si no cubres el pago para no generar intereses, el banco cobra intereses sobre tu saldo y, según tu contrato, puede cancelar el beneficio y cobrar intereses sobre lo que falte. Revisa las condiciones de tu tarjeta."}}, {"@type": "Question", "name": "¿Cómo calculo cuánto pago al mes?", "acceptedAnswer": {"@type": "Answer", "text": "Divide el precio entre el número de meses. Por ejemplo, $9,600 a 12 meses son $800 al mes. Súmalo a las demás mensualidades que ya tengas para saber cuánto se lleva tu tarjeta cada mes."}}]}</script>
 <link rel="stylesheet" href="../blog.css?v=4">
 <style>
-.calc{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:24px;margin:28px 0}
-.calc .row{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px}
-.calc label{display:flex;flex-direction:column;gap:6px;font-size:14px;color:var(--muted)}
-.calc input,.calc select{font:inherit;font-size:17px;color:var(--text);background:var(--card2);border:1px solid var(--line);border-radius:12px;padding:10px 12px;min-width:0}
-.calc .out{margin-top:20px;display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
-.calc .out div{background:#0d1f18;border:1px solid rgba(52,211,153,.25);border-radius:14px;padding:14px}
-.calc .out small{display:block;color:var(--muted);font-size:13px}
-.calc .out b{font-size:22px;color:var(--green)}
-.calc .note{font-size:14px!important;color:var(--muted)!important;margin:14px 0 0!important}
+.zb{--g1:#1c1c1e;--g2:#2c2c2e;--sep:rgba(255,255,255,.08);--acc:#30D158;--org:#FF9F0A;font-family:-apple-system,"SF Pro Text",sans-serif;background:#000;border-radius:30px;padding:14px;margin:28px 0;border:1px solid var(--line)}
+.zb .card{background:var(--g2);border-radius:20px;margin:10px 0;overflow:hidden}
+.zb .r{display:flex;align-items:center;gap:12px;padding:14px 16px;min-height:56px}
+.zb .r+.r{border-top:1px solid var(--sep)}
+.zb .ic{flex:none;width:30px;height:30px;border-radius:50%;display:flex;align-items:center;justify-content:center}
+.zb .ic svg{width:17px;height:17px;fill:none;stroke:#fff;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.zb .lb{flex:1;min-width:0;font-size:17px;color:#fff;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.zb input{font:inherit;font-size:17px;color:var(--acc);background:transparent;border:0;text-align:right;width:6.5em;min-width:0;padding:0;outline:none;color-scheme:dark}
+.zb input:focus{text-decoration:underline}
+.zb input[type=number]{-moz-appearance:textfield}.zb input::-webkit-inner-spin-button{display:none}
+.zb .seg{display:flex;gap:4px;background:#000;border-radius:999px;padding:4px;margin:0 16px 14px}
+.zb .seg button{flex:1;font:inherit;font-size:15px;font-weight:600;color:#8e8e93;background:transparent;border:0;border-radius:999px;padding:8px 0;min-width:0;cursor:pointer}
+.zb .seg button[aria-pressed=true]{color:var(--acc);background:var(--g2);box-shadow:inset 0 0 0 1px rgba(255,255,255,.12)}
+.zb .big{padding:16px}
+.zb .big .t{display:flex;justify-content:space-between;align-items:baseline;gap:12px;font-size:21px;font-weight:600;color:#fff}
+.zb .big .t b{font-size:24px}
+.zb .big .s{font-size:16px;color:#d1d1d6;margin-top:4px}
+.zb .big .s em{font-style:normal;color:var(--org)}
+.zb .v{font-size:17px;color:#fff;text-align:right;white-space:nowrap}
+.zb .sub{display:flex;align-items:center;gap:8px;padding:4px 16px 4px 60px;font-size:14px;color:#aeaeb2}
+.zb .sub .tx{flex:1;min-width:0}
+.zb .sub .dot{width:14px;height:14px;min-width:14px;box-sizing:border-box;border:1.6px solid var(--org);border-radius:50%;flex:none}
+.zb details{background:transparent;border:0;padding:0;margin:0}
+.zb summary{list-style:none;display:flex;align-items:center;gap:12px;padding:14px 16px;cursor:pointer;font-weight:400}
+.zb summary::-webkit-details-marker{display:none}
+.zb summary .chev{transition:transform .2s;flex:none}
+.zb details[open] .chev{transform:rotate(90deg)}
+.zb details .list{padding:0 0 12px}
+.zb .note{font-size:13px!important;color:#8e8e93!important;margin:10px 6px 2px!important;line-height:1.5}
 .ex{width:100%;border-collapse:collapse;margin:16px 0 24px;font-size:16px}
 .ex th,.ex td{text-align:left;padding:10px 8px;border-bottom:1px solid var(--line);color:#d2d2d7}
 .ex th{color:var(--text)}
 .wrap{overflow-x:auto}
-details{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 20px;margin:10px 0}
-details summary{cursor:pointer;font-weight:600;font-size:17px}
-details p{margin:12px 0 0!important}
+main>details{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 20px;margin:10px 0}
+main>details summary{cursor:pointer;font-weight:600;font-size:17px}
+main>details p{margin:12px 0 0!important}
 </style>
 </head>
 <body>
@@ -59,19 +79,21 @@ details p{margin:12px 0 0!important}
 
 <h2>Calculadora de meses sin intereses</h2>
 <p>Pon el precio, el plazo, el día que compras y el día de corte de tu tarjeta. Te dice cuánto pagas al mes y en qué mes termina.</p>
-<div class="calc" id="calc">
-<div class="row">
-<label>Precio de la compra<input id="c-precio" type="number" inputmode="decimal" min="0" step="0.01" value="9600"></label>
-<label>Meses<select id="c-meses"><option>3</option><option>6</option><option>9</option><option selected>12</option><option>18</option><option>24</option></select></label>
-<label>Fecha de compra<input id="c-fecha" type="date"></label>
-<label>Día de corte<input id="c-corte" type="number" inputmode="numeric" min="1" max="31" value="15"></label>
+<div class="zb" id="calc">
+<div class="card">
+<div class="r"><span class="ic" style="background:#FF9F0A"><svg viewBox="0 0 24 24"><path d="M4 6h16v12H4z"/><path d="M4 10h16"/></svg></span><span class="lb">Precio</span><span style="color:#30D158;font-size:17px;margin-right:-8px">$</span><input id="c-precio" type="text" inputmode="decimal" value="9600" aria-label="Precio de la compra" style="width:5ch"></div>
+<div class="r"><span class="ic" style="background:#BF5AF2"><svg viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M9 3v4M15 3v4"/></svg></span><span class="lb">Meses</span></div>
+<div class="seg" role="group" aria-label="Meses"><button type="button" data-m="3" aria-pressed="false">3</button><button type="button" data-m="6" aria-pressed="false">6</button><button type="button" data-m="9" aria-pressed="false">9</button><button type="button" data-m="12" aria-pressed="true">12</button><button type="button" data-m="18" aria-pressed="false">18</button><button type="button" data-m="24" aria-pressed="false">24</button></div>
+<div class="r"><span class="ic" style="background:#0A84FF"><svg viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M9 3v4M15 3v4"/></svg></span><span class="lb">Compra</span><input id="c-fecha" type="date" style="width:8.6em" aria-label="Fecha de compra"></div>
+<div class="r"><span class="ic" style="background:#FF453A"><svg viewBox="0 0 24 24"><path d="M6 12h12M12 6v12" transform="rotate(45 12 12)"/></svg></span><span class="lb">Día de corte</span><input id="c-corte" type="number" inputmode="numeric" min="1" max="31" value="15" aria-label="Día de corte" style="width:3.5em"></div>
 </div>
-<div class="out">
-<div><small>Pagas al mes</small><b id="o-mes">—</b></div>
-<div><small>Primera mensualidad</small><b id="o-ini">—</b></div>
-<div><small>Última mensualidad</small><b id="o-fin">—</b></div>
+<div class="card big"><div class="t"><span>Pagas al mes</span><b id="o-mes">—</b></div><div class="s" id="o-mes-s"></div></div>
+<div class="card">
+<div class="r"><span class="ic" style="background:#FF9F0A"><svg viewBox="0 0 24 24"><path d="M6 20V5M6 5h10l-2 4 2 4H6"/></svg></span><span class="lb">Primera</span><span class="v" id="o-ini">—</span></div>
+<div class="r"><span class="ic" style="background:#30D158"><svg viewBox="0 0 24 24"><path d="M6 12.5l4 4 8-9"/></svg></span><span class="lb">Última</span><span class="v" id="o-fin">—</span></div>
+<details><summary><span class="ic" style="background:#FF9F0A"><svg viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M9 3v4M15 3v4"/></svg></span><span class="lb">Calendario de pagos</span><svg class="chev" viewBox="0 0 24 24" width="16" height="16" style="fill:none;stroke:#30D158;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round"><path d="M9 5l7 7-7 7"/></svg></summary><div class="list" id="o-list"></div></details>
 </div>
-<p class="note">La mensualidad aparece en el estado de cuenta del corte que se indica. Si el precio no se divide exacto, la última puede variar por centavos. Es una estimación: tu banco tiene la última palabra.</p>
+<p class="note">Cada mensualidad cae en el corte indicado. Si el precio no se divide exacto, la última ajusta los centavos. Es una estimación: tu banco tiene la última palabra.</p>
 </div>
 
 <h2>Cuándo se cobra la primera mensualidad</h2>
@@ -122,24 +144,26 @@ details p{margin:12px 0 0!important}
 <script>
 (function(){
 var $=function(i){return document.getElementById(i)};
-var meses=['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre'];
-var f=$('c-fecha'); var t=new Date(); f.value=t.getFullYear()+'-'+String(t.getMonth()+1).padStart(2,'0')+'-'+String(t.getDate()).padStart(2,'0');
-var money=new Intl.NumberFormat('es-MX',{style:'currency',currency:'MXN'});
-function cut(y,m,d){var last=new Date(y,m+1,0).getDate();return new Date(y,m,Math.min(d,last));}
-function txt(x){return x.getDate()+' de '+meses[x.getMonth()]+' de '+x.getFullYear();}
+var M=['ene','feb','mar','abr','may','jun','jul','ago','sep','oct','nov','dic'];
+var f=$('c-fecha'),t=new Date();f.value=t.getFullYear()+'-'+String(t.getMonth()+1).padStart(2,'0')+'-'+String(t.getDate()).padStart(2,'0');
+var n=12,money=new Intl.NumberFormat('es-MX',{style:'currency',currency:'MXN'});
+function cut(y,m,d){var l=new Date(y,m+1,0).getDate();return new Date(y,m,Math.min(d,l));}
+function tx(x){return x.getDate()+' '+M[x.getMonth()]+' '+String(x.getFullYear()).slice(2);}
+function esc(x){return String(x).replace(/[&<>]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;'}[c]});}
+document.querySelectorAll('#calc .seg button').forEach(function(b){b.addEventListener('click',function(){n=+b.dataset.m;document.querySelectorAll('#calc .seg button').forEach(function(o){o.setAttribute('aria-pressed',o===b)});calc();});});
 function calc(){
- var p=parseFloat($('c-precio').value),n=parseInt($('c-meses').value,10),c=parseInt($('c-corte').value,10);
- var parts=(f.value||'').split('-');
- if(!(p>0)||!(c>=1&&c<=31)||parts.length!==3){$('o-mes').textContent=$('o-ini').textContent=$('o-fin').textContent='—';return;}
- var y=+parts[0],m=+parts[1]-1,d=+parts[2];
- var first=cut(y,m,c); if(d>first.getDate()){first=cut(y,m+1,c);} 
- var fm=first.getMonth(),fy=first.getFullYear();
- var last=cut(fy,fm+n-1,c);
- $('o-mes').textContent=money.format(Math.floor(p/n*100)/100);
- $('o-ini').textContent='Corte del '+txt(first);
- $('o-fin').textContent='Corte del '+txt(last);
+ var pe=$('c-precio');pe.style.width=Math.max(2,pe.value.length+1)+'ch';var p=parseFloat(pe.value.replace(/[^0-9.]/g,'')),c=parseInt($('c-corte').value,10),q=(f.value||'').split('-');
+ if(!(p>0)||!(c>=1&&c<=31)||q.length!==3){['o-mes','o-ini','o-fin'].forEach(function(i){$(i).textContent='—'});$('o-mes-s').textContent='';$('o-list').innerHTML='';return;}
+ var y=+q[0],m=+q[1]-1,d=+q[2],first=cut(y,m,c);if(d>first.getDate())first=cut(y,m+1,c);
+ var cents=Math.round(p*100),each=Math.floor(cents/n),lastAmt=cents-each*(n-1);
+ $('o-mes').textContent=money.format(each/100);
+ var days=Math.round((first-new Date(t.getFullYear(),t.getMonth(),t.getDate()))/864e5);
+ $('o-mes-s').innerHTML=n+' mensualidades'+(days>=0?' · primera <em>'+(days===0?'hoy':'en '+days+' días')+'</em>':'');
+ var rows='';for(var i=0;i<n;i++){var dt=cut(first.getFullYear(),first.getMonth()+i,c);rows+='<div class="sub"><span class="dot"></span><span class="tx">'+(i+1)+' de '+n+' · '+tx(dt)+'</span><span>'+esc(money.format((i===n-1?lastAmt:each)/100))+'</span></div>';}
+ $('o-list').innerHTML=rows;
+ $('o-ini').textContent=tx(first);$('o-fin').textContent=tx(cut(first.getFullYear(),first.getMonth()+n-1,c));
 }
-['c-precio','c-meses','c-fecha','c-corte'].forEach(function(i){$(i).addEventListener('input',calc);$(i).addEventListener('change',calc);});
+['c-precio','c-fecha','c-corte'].forEach(function(i){$(i).addEventListener('input',calc);$(i).addEventListener('change',calc);});
 calc();
 })();
 </script>
