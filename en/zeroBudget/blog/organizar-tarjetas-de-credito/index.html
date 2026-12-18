@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>How to organize multiple credit cards without losing track | ZeroBudget</title>
-<meta name="description" content="How to keep track of several credit cards: statement closing date, payment due date, balance used and available credit in one place.">
+<title>How to organize credit cards: track multiple cards, due dates and balances | ZeroBudget</title>
+<meta name="description" content="A simple system to organize multiple credit cards: track closing and due dates, pay in full, keep utilization low, and see every card and loan payment in one place. Includes a free card calendar.">
 <link rel="canonical" href="https://araniosoft.com/en/zeroBudget/blog/organizar-tarjetas-de-credito/">
 <link rel="alternate" hreflang="es" href="https://araniosoft.com/zeroBudget/blog/organizar-tarjetas-de-credito/">
 <link rel="alternate" hreflang="en" href="https://araniosoft.com/en/zeroBudget/blog/organizar-tarjetas-de-credito/">
@@ -13,35 +13,141 @@
 <link rel="alternate" hreflang="ja" href="https://araniosoft.com/ja/zeroBudget/blog/organizar-tarjetas-de-credito/">
 <link rel="alternate" hreflang="ko" href="https://araniosoft.com/ko/zeroBudget/blog/organizar-tarjetas-de-credito/">
 <link rel="alternate" hreflang="x-default" href="https://araniosoft.com/zeroBudget/blog/organizar-tarjetas-de-credito/">
-<meta property="og:title" content="How to organize multiple credit cards without losing track | ZeroBudget">
-<meta property="og:description" content="How to keep track of several credit cards: statement closing date, payment due date, balance used and available credit in one place.">
+<meta property="og:title" content="How to organize credit cards: track multiple cards, due dates and balances | ZeroBudget">
+<meta property="og:description" content="A simple system to organize multiple credit cards: track closing and due dates, pay in full, keep utilization low, and see every card and loan payment in one place. Includes a free card calendar.">
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://araniosoft.com/en/zeroBudget/blog/organizar-tarjetas-de-credito/">
-<meta property="og:image" content="https://araniosoft.com/zeroBudget/screenshots/en/msi.png?v=4">
+<meta property="og:image" content="https://araniosoft.com/zeroBudget/screenshots/en/cards-overview.png?v=1">
 <meta property="og:locale" content="en_US">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "How to organize multiple credit cards without losing track", "description": "How to keep track of several credit cards: statement closing date, payment due date, balance used and available credit in one place.", "inLanguage": "en", "datePublished": "2026-10-12", "dateModified": "2026-10-12", "author": {"@type": "Organization", "name": "Araniosoft", "url": "https://araniosoft.com"}, "publisher": {"@type": "Organization", "name": "Araniosoft", "url": "https://araniosoft.com"}, "mainEntityOfPage": "https://araniosoft.com/en/zeroBudget/blog/organizar-tarjetas-de-credito/"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "How to organize your credit cards and never miss a due date", "description": "A simple system to organize multiple credit cards: track closing and due dates, pay in full, keep utilization low, and see every card and loan payment in one place. Includes a free card calendar.", "inLanguage": "en", "datePublished": "2026-10-12", "dateModified": "2026-12-18", "author": {"@type": "Organization", "name": "Araniosoft", "url": "https://araniosoft.com"}, "publisher": {"@type": "Organization", "name": "Araniosoft", "url": "https://araniosoft.com"}, "mainEntityOfPage": "https://araniosoft.com/en/zeroBudget/blog/organizar-tarjetas-de-credito/"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do I organize multiple credit cards?", "acceptedAnswer": {"@type": "Answer", "text": "Write down three dates and two numbers for every card: the statement closing date, the payment due date, the statement balance, the credit limit and what you have used. Put them in one calendar or app, set up autopay for at least the minimum, and review each card a few days before it closes."}}, {"@type": "Question", "name": "What is the difference between the closing date and the due date?", "acceptedAnswer": {"@type": "Answer", "text": "The closing date is the last day of the billing period, when your statement balance is calculated. The due date is when that statement must be paid, usually a few weeks later. Purchases made after the closing date go on the next statement."}}, {"@type": "Question", "name": "How can I keep track of multiple credit card due dates?", "acceptedAnswer": {"@type": "Answer", "text": "Use a single calendar with every card's due date and a reminder a few days before. Many issuers also let you change your due date, so you can line several cards up on dates that work with your paycheck."}}, {"@type": "Question", "name": "How much of my credit limit should I use?", "acceptedAnswer": {"@type": "Answer", "text": "A common guideline is to keep the balance reported on your statement well below your limit, often under 30%. Paying part of the balance before the closing date lowers the balance that gets reported."}}, {"@type": "Question", "name": "Can I track loans and credit cards in the same place?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Add each loan payment as a scheduled monthly expense next to your cards, so you see every payment that is coming up in one view instead of in separate bank apps."}}, {"@type": "Question", "name": "Should I pay the statement balance or the current balance?", "acceptedAnswer": {"@type": "Answer", "text": "Paying the full statement balance by the due date is usually enough to avoid interest on purchases. The current balance also includes purchases made after the statement closed, which will be on your next statement."}}]}</script>
 <link rel="stylesheet" href="/zeroBudget/blog/blog.css?v=4">
+<style>
+.zb{--g1:#1c1c1e;--g2:#2c2c2e;--sep:rgba(255,255,255,.08);--acc:#30D158;--org:#FF9F0A;font-family:-apple-system,"SF Pro Text",sans-serif;background:#000;border-radius:30px;padding:14px;margin:28px 0;border:1px solid var(--line)}
+.zb .card{background:var(--g2);border-radius:20px;margin:10px 0;overflow:hidden}
+.zb .r{display:flex;align-items:center;gap:12px;padding:14px 16px;min-height:56px}
+.zb .r+.r{border-top:1px solid var(--sep)}
+.zb .ic{flex:none;width:30px;height:30px;border-radius:50%;display:flex;align-items:center;justify-content:center}
+.zb .ic svg{width:17px;height:17px;fill:none;stroke:#fff;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.zb .lb{flex:1;min-width:0;font-size:17px;color:#fff;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.zb input{font:inherit;font-size:17px;color:var(--acc);background:transparent;border:0;text-align:right;width:6.5em;min-width:0;padding:0;outline:none;color-scheme:dark}
+.zb input:focus{text-decoration:underline}
+.zb input[type=number]{-moz-appearance:textfield}.zb input::-webkit-inner-spin-button{display:none}
+.zb .seg{display:flex;gap:4px;background:#000;border-radius:999px;padding:4px;margin:0 16px 14px}
+.zb .seg button{flex:1;font:inherit;font-size:15px;font-weight:600;color:#8e8e93;background:transparent;border:0;border-radius:999px;padding:8px 0;min-width:0;cursor:pointer}
+.zb .seg button[aria-pressed=true]{color:var(--acc);background:var(--g2);box-shadow:inset 0 0 0 1px rgba(255,255,255,.12)}
+.zb .big{padding:16px}
+.zb .big .t{display:flex;justify-content:space-between;align-items:baseline;gap:12px;font-size:21px;font-weight:600;color:#fff}
+.zb .big .t b{font-size:24px}
+.zb .big .s{font-size:16px;color:#d1d1d6;margin-top:4px}
+.zb .big .s em{font-style:normal;color:var(--org)}
+.zb .v{font-size:17px;color:#fff;text-align:right;white-space:nowrap}
+.zb .sub{display:flex;align-items:center;gap:8px;padding:4px 16px 4px 60px;font-size:14px;color:#aeaeb2}
+.zb .sub .tx{flex:1;min-width:0}
+.zb .sub .dot{width:14px;height:14px;min-width:14px;box-sizing:border-box;border:1.6px solid var(--org);border-radius:50%;flex:none}
+.zb details{background:transparent;border:0;padding:0;margin:0}
+.zb summary{list-style:none;display:flex;align-items:center;gap:12px;padding:14px 16px;cursor:pointer;font-weight:400}
+.zb summary::-webkit-details-marker{display:none}
+.zb summary .chev{transition:transform .2s;flex:none}
+.zb details[open] .chev{transform:rotate(90deg)}
+.zb details .list{padding:0 0 12px}
+.zb .note{font-size:13px!important;color:#8e8e93!important;margin:10px 6px 2px!important;line-height:1.5}
+.ex{width:100%;border-collapse:collapse;margin:16px 0 24px;font-size:16px}
+.ex th,.ex td{text-align:left;padding:10px 8px;border-bottom:1px solid var(--line);color:#d2d2d7}
+.ex th{color:var(--text)}
+.wrap{overflow-x:auto}
+main>details{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 20px;margin:10px 0}
+main>details summary{cursor:pointer;font-weight:600;font-size:17px}
+main>details p{margin:12px 0 0!important}
+.zb .cardrow{display:grid;grid-template-columns:1fr auto auto;gap:10px;align-items:center;padding:12px 16px}
+.zb .cardrow+.cardrow{border-top:1px solid var(--sep)}
+.zb .cardrow input{text-align:left;width:100%;color:#fff}
+.zb .cardrow .num{width:2.6em;text-align:right;color:var(--acc)}
+.zb .hdr{display:grid;grid-template-columns:1fr auto auto;gap:10px;padding:12px 16px 0;font-size:12px;color:#8e8e93;text-transform:uppercase;letter-spacing:.04em}
+.zb .hdr span:nth-child(n+2){width:4.2em;text-align:right}
+.zb .cardrow .num{width:4.2em}
+.zb .ev{display:flex;align-items:center;gap:12px;padding:12px 16px}
+.zb .ev+.ev{border-top:1px solid var(--sep)}
+.zb .ev .d{flex:none;width:46px;text-align:center;border-radius:12px;background:#000;padding:6px 0;line-height:1.1}
+.zb .ev .d b{display:block;font-size:19px;color:#fff}.zb .ev .d small{font-size:11px;color:#8e8e93;text-transform:uppercase}
+.zb .ev .x{flex:1;min-width:0;font-size:16px;color:#fff}.zb .ev .x small{display:block;font-size:13px;color:#aeaeb2}
+.zb .ev .w{font-size:14px;color:var(--org);white-space:nowrap}
+.zb .stripe{width:4px;align-self:stretch;border-radius:2px;flex:none}
+</style>
 </head>
 <body>
 <nav class="nav"><a class="nav-logo" href="/en/zeroBudget/"><img src="/zeroBudget/logo.png?v=3" alt="ZeroBudget">ZeroBudget</a><div class="nav-links"><a class="t" href="/en/zeroBudget/blog/">Blog</a><a class="nav-cta" href="https://apps.apple.com/app/zerobudget/id6759937538">Download</a></div></nav>
-<header class="hero"><p class="eyebrow">ZeroBudget guide</p><h1>How to organize multiple credit cards without losing track</h1><p class="lead">With two or more cards it's easy to forget when each one closes and when each one is due. Getting organized starts with knowing three things about every card.</p></header>
+<header class="hero"><p class="eyebrow">ZeroBudget guide</p><h1>How to organize your credit cards and never miss a due date</h1><p class="lead">With two or more cards, every one closes and comes due on a different day. Here is a simple system to keep them straight, plus a free calendar that shows what is coming next.</p></header>
 <main>
-<h2>What you need to know about each card</h2>
+
+<h2>Why several cards get messy</h2>
+<p>Each card runs on its own clock. It has a <strong>closing date</strong>, when the billing period ends and your statement is calculated, and a <strong>due date</strong>, usually a few weeks later. With three cards that is six dates a month, none of them lined up, plus three balances and three limits. Missing one payment can mean a late fee and interest, even if you had the money.</p>
+
+<h2>What to track for each card</h2>
 <ul>
-<li><strong>Statement closing date:</strong> the day the billing period ends and your statement is calculated.</li>
-<li><strong>Payment due date:</strong> usually a few days after the closing date.</li>
-<li><strong>Credit limit and balance used:</strong> to know how much you have left.</li>
+<li><strong>Statement closing date:</strong> purchases after this day go on the next statement.</li>
+<li><strong>Payment due date:</strong> the day the statement balance has to be paid.</li>
+<li><strong>Statement balance:</strong> what you owe for the period that just closed.</li>
+<li><strong>Credit limit and balance used:</strong> how much room you have left.</li>
+<li><strong>What the card is for:</strong> groceries, travel, subscriptions… one job per card makes everything easier to follow.</li>
 </ul>
-<h2>A habit that helps</h2>
-<p>Log every purchase with the card you used and review the period before it closes. That way you know how much you'll owe before the statement arrives.</p>
+
+<h2>A simple system that works</h2>
+<ol>
+<li><strong>List every card with its dates.</strong> One place, not five bank apps.</li>
+<li><strong>Turn on autopay for at least the minimum.</strong> It is a safety net so a busy week never becomes a late payment.</li>
+<li><strong>Pay the full statement balance by the due date.</strong> That is usually what keeps purchases interest-free.</li>
+<li><strong>Line up due dates if you can.</strong> Many issuers let you change your due date, so you can match it to your paycheck.</li>
+<li><strong>Keep utilization low.</strong> A common guideline is to keep the reported balance well under your limit, often below 30%. Paying before the closing date lowers what gets reported.</li>
+<li><strong>Review each card before it closes.</strong> A two-minute check tells you what the statement will be before it arrives.</li>
+</ol>
+
+<h2>Your credit card calendar</h2>
+<p>Type each card's closing day and how many days later it is due. The calendar puts every upcoming closing and payment in order.</p>
+<div class="zb" id="cal">
+<div class="card"><div class="hdr"><span>Card</span><span>Closes</span><span>Days</span></div><div class="cardrow"><input class="nm" value="Visa" aria-label="Card name"><input class="num cl" type="number" inputmode="numeric" min="1" max="31" value="15" aria-label="Closing day"><input class="num dd" type="number" inputmode="numeric" min="1" max="60" value="20" aria-label="Days until due"></div><div class="cardrow"><input class="nm" value="Mastercard" aria-label="Card name"><input class="num cl" type="number" inputmode="numeric" min="1" max="31" value="5" aria-label="Closing day"><input class="num dd" type="number" inputmode="numeric" min="1" max="60" value="20" aria-label="Days until due"></div><div class="cardrow"><input class="nm" value="Amex" aria-label="Card name"><input class="num cl" type="number" inputmode="numeric" min="1" max="31" value="28" aria-label="Closing day"><input class="num dd" type="number" inputmode="numeric" min="1" max="60" value="25" aria-label="Days until due"></div></div>
+<div class="card" id="evs"></div>
+<p class="note">“Closes” is the day of the month your statement closes. “Days” is how many days later the payment is due (it is on your statement; it is often around 21 to 25 days). Dates are estimates: your statement has the final word.</p>
+</div>
+
+<h2>Loans and credit cards in one tracker</h2>
+<p>A car loan or a personal loan is just another fixed payment with a due date. Put it on the same calendar as your cards, so the whole month of payments is visible in one view. In ZeroBudget you add it as a scheduled monthly expense and it shows up next to your cards.</p>
+
 <h2>How ZeroBudget does it</h2>
-<p>Each card has its own screen. There you see the current period, what you owe from the previous period with its due date, purchases, refunds and payments, the estimated closing balance, pending installments, balance used and available credit.</p>
-<p>You can go back to earlier periods to see what happened at each closing.</p>
-<img class="shot" src="/zeroBudget/screenshots/en/msi.png?v=4" alt="A credit card screen in ZeroBudget with estimated closing balance and pending installments" loading="lazy">
+<p>The <strong>Accounts</strong> tab shows every card in one list with its next closing date, its due date and the estimated statement, plus the total for all of them.</p>
+<img class="shot" src="/zeroBudget/screenshots/en/cards-overview.png?v=1" alt="All credit cards in one place in ZeroBudget, with closing date, due date and estimated statement for each card" loading="lazy">
+<p>Tap a card to see what is due from the previous period and when, this period's expenses, refunds, installments, scheduled charges and payments, and the estimated statement. Your data stays on your iPhone: no bank login and no account.</p>
+<img class="shot" src="/zeroBudget/screenshots/en/card-detail.png?v=1" alt="A credit card in ZeroBudget: previous period due on Jan 4, expenses, installments and estimated statement" loading="lazy">
+
+<h2>Frequently asked questions</h2>
+<details><summary>How do I organize multiple credit cards?</summary><p>Write down three dates and two numbers for every card: the statement closing date, the payment due date, the statement balance, the credit limit and what you have used. Put them in one calendar or app, set up autopay for at least the minimum, and review each card a few days before it closes.</p></details><details><summary>What is the difference between the closing date and the due date?</summary><p>The closing date is the last day of the billing period, when your statement balance is calculated. The due date is when that statement must be paid, usually a few weeks later. Purchases made after the closing date go on the next statement.</p></details><details><summary>How can I keep track of multiple credit card due dates?</summary><p>Use a single calendar with every card's due date and a reminder a few days before. Many issuers also let you change your due date, so you can line several cards up on dates that work with your paycheck.</p></details><details><summary>How much of my credit limit should I use?</summary><p>A common guideline is to keep the balance reported on your statement well below your limit, often under 30%. Paying part of the balance before the closing date lowers the balance that gets reported.</p></details><details><summary>Can I track loans and credit cards in the same place?</summary><p>Yes. Add each loan payment as a scheduled monthly expense next to your cards, so you see every payment that is coming up in one view instead of in separate bank apps.</p></details><details><summary>Should I pay the statement balance or the current balance?</summary><p>Paying the full statement balance by the due date is usually enough to avoid interest on purchases. The current balance also includes purchases made after the statement closed, which will be on your next statement.</p></details>
+
 <div class="cta"><h3>Try it on your iPhone</h3><p>Free to start. The first 30 days include every Pro feature, with no card and no account: your data stays on your phone.</p><a class="badge" href="https://apps.apple.com/app/zerobudget/id6759937538"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.08-.7.74-1.07 1.31-2.9 1.23-.14-1.13.42-2.28 1-2.81"/></svg><span><small>Download on the</small><b>App Store</b></span></a></div>
 <h2>Keep reading</h2>
 <ul class="more"><li><a href="/en/zeroBudget/blog/presupuesto-base-cero/">How to build a zero-based budget</a></li><li><a href="/en/zeroBudget/blog/controlar-gastos-mensuales/">How to track your monthly expenses</a></li><li><a href="/en/zeroBudget/blog/controlar-meses-sin-intereses/">How to keep track of interest-free installments</a></li><li><a href="/en/zeroBudget/controlar-gastos-iphone/">Expense tracker apps for iPhone without the cloud</a></li></ul>
 </main>
 <footer><div class="fi"><div class="fl"><a href="/zeroBudget/privacy-en.html">Privacy Policy</a><a href="/zeroBudget/terms-en.html">Terms of Service</a><a href="mailto:soporte@araniosoft.com">Contact</a><a href="/en/zeroBudget/blog/">Blog</a><a href="https://araniosoft.com/">Araniosoft</a></div><p class="fc">&copy; 2026 <a href="https://araniosoft.com/">Araniosoft</a>. All rights reserved.</p></div></footer>
+<script>
+(function(){
+var M=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+var C=['#0A84FF','#FF375F','#FFD60A','#30D158','#BF5AF2'];
+function cut(y,m,d){var l=new Date(y,m+1,0).getDate();return new Date(y,m,Math.min(d,l));}
+function esc(x){return String(x).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]});}
+function run(){
+ var t=new Date();t=new Date(t.getFullYear(),t.getMonth(),t.getDate());var ev=[];
+ document.querySelectorAll('#cal .cardrow').forEach(function(r,i){
+  var n=r.querySelector('.nm').value.trim()||('Card '+(i+1)),c=parseInt(r.querySelector('.cl').value,10),dd=parseInt(r.querySelector('.dd').value,10);
+  if(!(c>=1&&c<=31)||!(dd>=1&&dd<=60))return;
+  for(var k=-1;k<3;k++){var cl=cut(t.getFullYear(),t.getMonth()+k,c),due=new Date(cl.getTime());due.setDate(due.getDate()+dd);
+   if(cl>=t)ev.push({d:cl,n:n,i:i,k:'Statement closes',s:'Buys after this go on the next statement'});
+   if(due>=t)ev.push({d:due,n:n,i:i,k:'Payment due',s:'Statement that closed '+M[cl.getMonth()]+' '+cl.getDate()});}
+ });
+ ev.sort(function(a,b){return a.d-b.d});ev=ev.slice(0,6);
+ document.getElementById('evs').innerHTML=ev.map(function(e){var days=Math.round((e.d-t)/864e5);
+  return '<div class="ev"><span class="stripe" style="background:'+C[e.i%C.length]+'"></span><span class="d"><small>'+M[e.d.getMonth()]+'</small><b>'+e.d.getDate()+'</b></span><span class="x">'+esc(e.n)+' · '+e.k+'<small>'+e.s+'</small></span><span class="w">'+(days===0?'Today':'in '+days+' d')+'</span></div>';}).join('')||'<div class="ev"><span class="x">Add a closing day to see your calendar.</span></div>';
+}
+document.querySelectorAll('#cal input').forEach(function(x){x.addEventListener('input',run);});
+run();
+})();
+</script>
 </body>
 </html>
