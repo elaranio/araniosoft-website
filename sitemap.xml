@@ -577,4 +577,10 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://araniosoft.com/ko/zeroBudget/blog/controlar-meses-sin-intereses/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://araniosoft.com/zeroBudget/blog/controlar-meses-sin-intereses/"/>
   </url>
+  <url>
+    <loc>https://araniosoft.com/zeroBudget/blog/apps-gastos-msi-mexico/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
 </urlset>
