@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Cómo hacer un presupuesto base cero en 5 pasos | ZeroBudget</title>
-<meta name="description" content="Aprende a hacer un presupuesto base cero: asigna cada peso de tu ingreso antes de que empiece el mes y llega a cero sin dejar nada suelto.">
+<title>Presupuesto base cero: qué es, ejemplo y calculadora | ZeroBudget</title>
+<meta name="description" content="Qué es un presupuesto base cero personal, cómo hacerlo en 5 pasos, un ejemplo con números, ventajas y desventajas, y calculadora para repartir tu ingreso.">
 <link rel="canonical" href="https://araniosoft.com/zeroBudget/blog/presupuesto-base-cero/">
 <link rel="alternate" hreflang="es" href="https://araniosoft.com/zeroBudget/blog/presupuesto-base-cero/">
 <link rel="alternate" hreflang="en" href="https://araniosoft.com/en/zeroBudget/blog/presupuesto-base-cero/">
@@ -13,35 +13,153 @@
 <link rel="alternate" hreflang="ja" href="https://araniosoft.com/ja/zeroBudget/blog/presupuesto-base-cero/">
 <link rel="alternate" hreflang="ko" href="https://araniosoft.com/ko/zeroBudget/blog/presupuesto-base-cero/">
 <link rel="alternate" hreflang="x-default" href="https://araniosoft.com/zeroBudget/blog/presupuesto-base-cero/">
-<meta property="og:title" content="Cómo hacer un presupuesto base cero en 5 pasos | ZeroBudget">
-<meta property="og:description" content="Aprende a hacer un presupuesto base cero: asigna cada peso de tu ingreso antes de que empiece el mes y llega a cero sin dejar nada suelto.">
+<meta property="og:title" content="Presupuesto base cero: qué es, ejemplo y calculadora | ZeroBudget">
+<meta property="og:description" content="Qué es un presupuesto base cero personal, cómo hacerlo en 5 pasos, un ejemplo con números, ventajas y desventajas, y calculadora para repartir tu ingreso.">
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://araniosoft.com/zeroBudget/blog/presupuesto-base-cero/">
 <meta property="og:image" content="https://araniosoft.com/zeroBudget/screenshots/es/budget.png?v=4">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Cómo hacer un presupuesto base cero en 5 pasos", "description": "Aprende a hacer un presupuesto base cero: asigna cada peso de tu ingreso antes de que empiece el mes y llega a cero sin dejar nada suelto.", "inLanguage": "es", "datePublished": "2026-10-12", "dateModified": "2026-10-12", "author": {"@type": "Organization", "name": "Araniosoft", "url": "https://araniosoft.com"}, "publisher": {"@type": "Organization", "name": "Araniosoft", "url": "https://araniosoft.com"}, "mainEntityOfPage": "https://araniosoft.com/zeroBudget/blog/presupuesto-base-cero/"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Presupuesto base cero: qué es, ejemplo y calculadora", "description": "Qué es un presupuesto base cero personal, cómo hacerlo en 5 pasos, un ejemplo con números, ventajas y desventajas, y calculadora para repartir tu ingreso.", "inLanguage": "es", "datePublished": "2026-10-12", "dateModified": "2026-12-31", "author": {"@type": "Organization", "name": "Araniosoft", "url": "https://araniosoft.com"}, "publisher": {"@type": "Organization", "name": "Araniosoft", "url": "https://araniosoft.com"}, "mainEntityOfPage": "https://araniosoft.com/zeroBudget/blog/presupuesto-base-cero/"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Qué es un presupuesto base cero?", "acceptedAnswer": {"@type": "Answer", "text": "Es repartir todo tu ingreso entre gastos, ahorro y deudas antes de que empiece el mes, hasta que quedan $0 sin asignar. No significa gastar todo, sino que cada peso tiene un destino."}}, {"@type": "Question", "name": "¿Cómo hago un presupuesto base cero si me pagan por quincena?", "acceptedAnswer": {"@type": "Answer", "text": "Suma las dos quincenas para ver el mes completo y luego reparte los pagos según la fecha en que caen. También puedes hacer un reparto por quincena, siempre que cada una quede en cero."}}, {"@type": "Question", "name": "¿Qué diferencia hay entre base cero y la regla 50/30/20?", "acceptedAnswer": {"@type": "Answer", "text": "La regla 50/30/20 divide tu ingreso en tres bloques. El base cero llega al detalle: asigna cada peso a una categoría. Puedes usar los porcentajes como punto de partida y terminar en cero."}}, {"@type": "Question", "name": "¿Qué hago si me sobra dinero sin asignar?", "acceptedAnswer": {"@type": "Answer", "text": "Dale un destino: ahorro, una deuda o un gasto que viene. En base cero, el dinero sin asignar es un plan sin terminar."}}, {"@type": "Question", "name": "¿Hay una app para hacer un presupuesto base cero?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. ZeroBudget es una app para iPhone hecha para este método: repartes tu ingreso en categorías, registras tus gastos y ves cuánto te queda en cada una. Es gratis para empezar y no se conecta a tu banco."}}]}</script>
 <link rel="stylesheet" href="../blog.css?v=5">
+<style>
+.zb{--g1:#1c1c1e;--g2:#2c2c2e;--sep:rgba(255,255,255,.08);--acc:#30D158;--org:#FF9F0A;font-family:-apple-system,"SF Pro Text",sans-serif;background:#000;border-radius:30px;padding:14px;margin:28px 0;border:1px solid var(--line)}
+.zb .card{background:var(--g2);border-radius:20px;margin:10px 0;overflow:hidden}
+.zb .r{display:flex;align-items:center;gap:12px;padding:14px 16px;min-height:56px}
+.zb .r+.r{border-top:1px solid var(--sep)}
+.zb .ic{flex:none;width:30px;height:30px;border-radius:50%;display:flex;align-items:center;justify-content:center}
+.zb .ic svg{width:17px;height:17px;fill:none;stroke:#fff;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.zb .lb{flex:1;min-width:0;font-size:17px;color:#fff;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.zb input{font:inherit;font-size:17px;color:var(--acc);background:transparent;border:0;text-align:right;width:6.5em;min-width:0;padding:0;outline:none;color-scheme:dark}
+.zb input:focus{text-decoration:underline}
+.zb input[type=number]{-moz-appearance:textfield}.zb input::-webkit-inner-spin-button{display:none}
+.zb .seg{display:flex;gap:4px;background:#000;border-radius:999px;padding:4px;margin:0 16px 14px}
+.zb .seg button{flex:1;font:inherit;font-size:15px;font-weight:600;color:#8e8e93;background:transparent;border:0;border-radius:999px;padding:8px 0;min-width:0;cursor:pointer}
+.zb .seg button[aria-pressed=true]{color:var(--acc);background:var(--g2);box-shadow:inset 0 0 0 1px rgba(255,255,255,.12)}
+.zb .big{padding:16px}
+.zb .big .t{display:flex;justify-content:space-between;align-items:baseline;gap:12px;font-size:21px;font-weight:600;color:#fff}
+.zb .big .t b{font-size:24px}
+.zb .big .s{font-size:16px;color:#d1d1d6;margin-top:4px}
+.zb .big .s em{font-style:normal;color:var(--org)}
+.zb .v{font-size:17px;color:#fff;text-align:right;white-space:nowrap}
+.zb .sub{display:flex;align-items:center;gap:8px;padding:4px 16px 4px 60px;font-size:14px;color:#aeaeb2}
+.zb .sub .tx{flex:1;min-width:0}
+.zb .sub .dot{width:14px;height:14px;min-width:14px;box-sizing:border-box;border:1.6px solid var(--org);border-radius:50%;flex:none}
+.zb details{background:transparent;border:0;padding:0;margin:0}
+.zb summary{list-style:none;display:flex;align-items:center;gap:12px;padding:14px 16px;cursor:pointer;font-weight:400}
+.zb summary::-webkit-details-marker{display:none}
+.zb summary .chev{transition:transform .2s;flex:none}
+.zb details[open] .chev{transform:rotate(90deg)}
+.zb details .list{padding:0 0 12px}
+.zb .note{font-size:13px!important;color:#8e8e93!important;margin:10px 6px 2px!important;line-height:1.5}
+.ex{width:100%;border-collapse:collapse;margin:16px 0 24px;font-size:16px}
+.ex th,.ex td{text-align:left;padding:10px 8px;border-bottom:1px solid var(--line);color:#d2d2d7}
+.ex th{color:var(--text)}
+.wrap{overflow-x:auto}
+main>details{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 20px;margin:10px 0}
+main>details summary{cursor:pointer;font-weight:600;font-size:17px}
+main>details p{margin:12px 0 0!important}
+.ex td.n,.ex th.n{text-align:right}.ex td.n{white-space:nowrap}
+.ex tr.t td{color:var(--text);font-weight:600}
+.zb .hint{font-size:15px;color:#d1d1d6;padding:0 16px 14px}
+@media(max-width:560px){.ex{font-size:15px}.ex th,.ex td{padding:10px 5px}}
+</style>
 </head>
 <body>
-<nav class="nav"><a class="nav-logo" href="../../"><img src="../../logo.png?v=3" alt="ZeroBudget">ZeroBudget</a><div class="nav-links"><a class="t" href="../../blog/">Blog</a><a class="nav-cta" href="https://apps.apple.com/mx/app/zerobudget/id6759937538">Descargar</a></div></nav>
-<header class="hero"><p class="eyebrow">Guía ZeroBudget</p><h1>Cómo hacer un presupuesto base cero en 5 pasos</h1><p class="lead">Un presupuesto base cero consiste en darle un destino a cada peso de tu ingreso antes de que empiece el mes. La resta ingreso menos gastos asignados debe quedar en cero: no significa gastar todo, sino que nada queda sin plan, incluido el ahorro.</p></header>
+<nav class="nav"><a class="nav-logo" href="../../"><img src="../../logo.png?v=3" alt="ZeroBudget">ZeroBudget</a><div class="nav-links"><a class="t" href="../../blog/">Blog</a><a class="nav-cta" href="https://apps.apple.com/mx/app/zerobudget/id6759937538?pt=128610585&amp;ct=web-basecero&amp;mt=8">Descargar</a></div></nav>
+<header class="hero"><p class="eyebrow">Guía ZeroBudget</p><h1>Presupuesto base cero: qué es, ejemplo y calculadora</h1><p class="lead">Darle un destino a cada peso antes de gastarlo. Aquí está el método en 5 pasos, un ejemplo completo y una calculadora para repartir tu ingreso.</p></header>
 <main>
+<p><strong>En corto:</strong> un presupuesto base cero reparte todo tu ingreso entre gastos, ahorro y deudas hasta que quedan <strong>$0 sin asignar</strong>. No significa gastarte todo: el ahorro también es un destino. Significa que ningún peso se queda sin plan.</p>
+<p>Las empresas y los gobiernos usan el mismo nombre para algo más complejo. Esta guía es para tu dinero personal.</p>
 
-<h2>Los 5 pasos</h2>
+<h2>Cómo hacerlo en 5 pasos</h2>
 <ol>
-<li><strong>Anota tu ingreso del mes.</strong> Si tu sueldo es quincenal, suma las dos quincenas.</li>
-<li><strong>Reparte el ingreso en categorías.</strong> Una guía común es 50/20/20/10: necesidades, ahorro, deseos y deudas.</li>
-<li><strong>Divide cada categoría en subcategorías.</strong> Por ejemplo, en necesidades: renta, súper, servicios y transporte.</li>
-<li><strong>Registra tus gastos conforme ocurren.</strong> Así ves cuánto te queda en cada categoría.</li>
-<li><strong>Revisa al final del mes y ajusta.</strong> Si una categoría se quedó corta, el mes siguiente la subes y bajas otra.</li>
+<li><strong>Anota tu ingreso del mes.</strong> El que de verdad te cae, ya con descuentos. Si te pagan por quincena, suma las dos.</li>
+<li><strong>Aparta primero lo que no se negocia.</strong> Renta, servicios, transporte, comida y el pago de tus deudas.</li>
+<li><strong>Ponle cantidad al ahorro.</strong> Aunque sea poca. Si lo dejas para el final, casi nunca queda.</li>
+<li><strong>Reparte el resto hasta llegar a cero.</strong> Si sobra, dale un destino. Si falta, baja algo; no lo dejes en negativo.</li>
+<li><strong>Registra y ajusta.</strong> Durante el mes puedes mover dinero de una categoría a otra. Lo importante es que la suma siga en cero.</li>
 </ol>
-<h2>Cómo lo hace ZeroBudget</h2>
-<p>En ZeroBudget asignas tu ingreso a categorías con la guía 50/20/20/10 y la barra del presupuesto te muestra qué tanto has repartido. Cuando asignas el 100 % exacto, la barra se pone verde: ese es el cero.</p>
-<p>Después, cada gasto que registras se resta de su categoría y puedes ver el avance en el Heatmap.</p>
+
+<h2>Calculadora: reparte tu ingreso</h2>
+<p>Escribe tu ingreso y empezamos con una guía 50/20/20/10. Cambia los montos hasta que quede en cero.</p>
+<div class="zb" id="calc">
+<div class="card">
+<div class="r"><span class="ic" style="background:#30D158"><svg viewBox="0 0 24 24"><path d="M12 6v12M6 12h12"/></svg></span><span class="lb">Ingreso</span><span style="color:#30D158;font-size:17px;margin-right:-8px">$</span><input id="c-ing" type="text" inputmode="decimal" value="20000" aria-label="Ingreso" style="width:6ch"></div>
+<div class="r"><span class="ic" style="background:#BF5AF2"><svg viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M9 3v4M15 3v4"/></svg></span><span class="lb">¿Cada cuánto?</span></div>
+<div class="seg" role="group" aria-label="Frecuencia del ingreso"><button type="button" data-p="mes" aria-pressed="true">Mensual</button><button type="button" data-p="quincena" aria-pressed="false">Quincenal</button></div>
+</div>
+<div class="card">
+<div class="r"><span class="ic" style="background:#2B4FB3"><svg viewBox="0 0 24 24"><circle cx=12 cy=12 r=4 /></svg></span><span class="lb">Necesidades <span id="p-nec" style="color:#8e8e93;font-size:14px"></span></span><span style="color:#30D158;font-size:17px;margin-right:-8px">$</span><input id="c-nec" type="text" inputmode="decimal" aria-label="Necesidades" style="width:6ch"></div>
+<div class="r"><span class="ic" style="background:#2F7A5A"><svg viewBox="0 0 24 24"><circle cx=12 cy=12 r=4 /></svg></span><span class="lb">Ahorro <span id="p-aho" style="color:#8e8e93;font-size:14px"></span></span><span style="color:#30D158;font-size:17px;margin-right:-8px">$</span><input id="c-aho" type="text" inputmode="decimal" aria-label="Ahorro" style="width:6ch"></div>
+<div class="r"><span class="ic" style="background:#C79A12"><svg viewBox="0 0 24 24"><circle cx=12 cy=12 r=4 /></svg></span><span class="lb">Deseos <span id="p-des" style="color:#8e8e93;font-size:14px"></span></span><span style="color:#30D158;font-size:17px;margin-right:-8px">$</span><input id="c-des" type="text" inputmode="decimal" aria-label="Deseos" style="width:6ch"></div>
+<div class="r"><span class="ic" style="background:#E07B24"><svg viewBox="0 0 24 24"><circle cx=12 cy=12 r=4 /></svg></span><span class="lb">Deudas <span id="p-deu" style="color:#8e8e93;font-size:14px"></span></span><span style="color:#30D158;font-size:17px;margin-right:-8px">$</span><input id="c-deu" type="text" inputmode="decimal" aria-label="Deudas" style="width:6ch"></div>
+</div>
+<div class="card big"><div class="t"><span>Sin asignar</span><b id="o-res">—</b></div><div class="s" id="o-nota"></div></div>
+<p class="note">Al cambiar el ingreso, los montos vuelven a la guía 50/20/20/10. Es un punto de partida, no una regla.</p>
+</div>
+
+<h2>Ejemplo de presupuesto base cero</h2>
+<p>Con un ingreso de $20,000 al mes:</p>
+<div class="wrap"><table class="ex"><tr><th>Categoría</th><th class="n">Monto</th><th>En qué</th></tr>
+<tr><td>Necesidades</td><td class="n">$10,000</td><td>Renta $6,000 · súper $2,200 · transporte $1,000 · servicios $800</td></tr>
+<tr><td>Ahorro</td><td class="n">$4,000</td><td>Fondo de emergencia $2,500 · vacaciones $1,500</td></tr>
+<tr><td>Deseos</td><td class="n">$4,000</td><td>Restaurantes $1,500 · ropa $1,000 · salidas $1,000 · suscripciones $500</td></tr>
+<tr><td>Deudas</td><td class="n">$2,000</td><td>Pago de tarjeta $2,000</td></tr>
+<tr class="t"><td>Total</td><td class="n">$20,000</td><td>Ingreso $20,000 − asignado $20,000 = $0</td></tr>
+</table></div>
+<p>¿Y si a mitad de mes el súper ya va en $2,600? Pasas $400 de restaurantes al súper. El total sigue en cero y no tuviste que usar la tarjeta para tapar el hueco.</p>
+
+<h2>Ventajas y desventajas</h2>
+<div class="wrap"><table class="ex"><tr><th>Ventajas</th><th>Desventajas</th></tr>
+<tr><td>Sabes en qué se va a ir tu dinero antes de gastarlo</td><td>El primer mes toma más tiempo y sale con errores</td></tr>
+<tr><td>El ahorro y las deudas entran desde el principio</td><td>Necesitas registrar tus gastos seguido</td></tr>
+<tr><td>Notas rápido qué categoría se está pasando</td><td>Con ingresos variables hay que ajustarlo más</td></tr>
+</table></div>
+<p><strong>Si tu ingreso cambia cada mes,</strong> arma el presupuesto con tu mes más bajo de los últimos seis. Lo que entre de más lo repartes cuando llegue.</p>
+
+<h2>¿Base cero o regla 50/30/20?</h2>
+<div class="wrap"><table class="ex"><tr><th></th><th>Base cero</th><th>50/30/20</th></tr>
+<tr><td><strong>Cómo funciona</strong></td><td>Cada peso tiene un destino, hasta llegar a $0</td><td>Tres bloques: 50 % necesidades, 30 % deseos, 20 % ahorro</td></tr>
+<tr><td><strong>Detalle</strong></td><td>Alto, por categoría</td><td>Bajo, sólo porcentajes</td></tr>
+<tr><td><strong>Te conviene si</strong></td><td>Quieres saber exactamente dónde se va, o tienes deudas</td><td>Quieres una referencia rápida y ya ahorras</td></tr>
+</table></div>
+<p>No tienes que elegir. Puedes usar los porcentajes para empezar y después ajustar cada categoría hasta llegar a cero. Eso hace la calculadora de arriba, con una parte aparte para deudas.</p>
+
+<h2>Errores comunes</h2>
+<ul>
+<li><strong>Olvidar los gastos que no son mensuales.</strong> Tenencia, seguro, regalos o inscripciones. Suma lo del año, divídelo entre 12 y apártalo cada mes.</li>
+<li><strong>Poner números ideales.</strong> Si gastas $3,000 en súper, no escribas $1,800. Empieza con la realidad y baja poco a poco.</li>
+<li><strong>No dejar nada para gustos.</strong> Un presupuesto sin margen se abandona en dos semanas.</li>
+<li><strong>Rendirse el primer mes.</strong> Nadie le atina a la primera. Al tercero ya se parece a tu vida.</li>
+</ul>
+
+<h2 id="zerobudget">Cómo lo hace ZeroBudget</h2>
+<p>Escribes cuánto ganas y la app te propone un reparto que puedes cambiar. La barra del presupuesto muestra cuánto has asignado y se pone verde cuando llegas al 100 % exacto: ése es el cero.</p>
+<p>Después, cada gasto que registras se resta de su categoría, y antes de guardar ves cuánto te queda. Todo se hace en tu iPhone, sin cuentas y sin conectar tu banco.</p>
 <img class="shot" src="../../screenshots/es/budget.png?v=4" alt="Pantalla de Presupuesto de ZeroBudget con las categorías asignadas" loading="lazy">
 
-<div class="cta"><h3>Pruébalo en tu iPhone</h3><p>Gratis para empezar. Los primeros 30 días incluyen todas las funciones Pro, sin tarjeta y sin cuentas: tus datos se quedan en tu teléfono.</p><a class="badge" href="https://apps.apple.com/mx/app/zerobudget/id6759937538"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.08-.7.74-1.07 1.31-2.9 1.23-.14-1.13.42-2.28 1-2.81"/></svg><span><small>Descárgala en</small><b>App Store</b></span></a></div><h2>Sigue leyendo</h2>
-<ul class="more"><li><a href="../controlar-gastos-mensuales/">Cómo controlar tus gastos mensuales</a></li><li><a href="../organizar-tarjetas-de-credito/">Cómo organizar varias tarjetas de crédito</a></li><li><a href="../controlar-meses-sin-intereses/">Cómo controlar tus meses sin intereses</a></li><li><a href="../../controlar-gastos-iphone/">App para controlar gastos en iPhone sin conectar tu banco</a></li></ul>
+<h2>Preguntas frecuentes</h2>
+<details><summary>¿Qué es un presupuesto base cero?</summary><p>Es repartir todo tu ingreso entre gastos, ahorro y deudas antes de que empiece el mes, hasta que quedan $0 sin asignar. No significa gastar todo, sino que cada peso tiene un destino.</p></details><details><summary>¿Cómo hago un presupuesto base cero si me pagan por quincena?</summary><p>Suma las dos quincenas para ver el mes completo y luego reparte los pagos según la fecha en que caen. También puedes hacer un reparto por quincena, siempre que cada una quede en cero.</p></details><details><summary>¿Qué diferencia hay entre base cero y la regla 50/30/20?</summary><p>La regla 50/30/20 divide tu ingreso en tres bloques. El base cero llega al detalle: asigna cada peso a una categoría. Puedes usar los porcentajes como punto de partida y terminar en cero.</p></details><details><summary>¿Qué hago si me sobra dinero sin asignar?</summary><p>Dale un destino: ahorro, una deuda o un gasto que viene. En base cero, el dinero sin asignar es un plan sin terminar.</p></details><details><summary>¿Hay una app para hacer un presupuesto base cero?</summary><p>Sí. ZeroBudget es una app para iPhone hecha para este método: repartes tu ingreso en categorías, registras tus gastos y ves cuánto te queda en cada una. Es gratis para empezar y no se conecta a tu banco.</p></details>
+
+<div class="cta"><h3>Pruébalo en tu iPhone</h3><p>Gratis para empezar. Los primeros 30 días incluyen todas las funciones Pro, sin tarjeta y sin cuentas: tus datos se quedan en tu teléfono.</p><a class="badge" href="https://apps.apple.com/mx/app/zerobudget/id6759937538?pt=128610585&amp;ct=web-basecero&amp;mt=8"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.08-.7.74-1.07 1.31-2.9 1.23-.14-1.13.42-2.28 1-2.81"/></svg><span><small>Descárgala en</small><b>App Store</b></span></a></div><h2>Sigue leyendo</h2>
+<ul class="more"><li><a href="../controlar-gastos-mensuales/">Cómo organizar tus gastos mensuales, con ejemplo</a></li><li><a href="../organizar-tarjetas-de-credito/">Fecha de corte y fecha de pago: cómo organizar tus tarjetas</a></li><li><a href="../controlar-meses-sin-intereses/">Meses sin intereses: cómo funcionan</a></li><li><a href="../../controlar-gastos-iphone/">App para controlar gastos en iPhone sin conectar tu banco</a></li></ul>
 </main>
 <footer><div class="fi"><div class="fl"><a href="../../privacy.html">Política de Privacidad</a><a href="../../terms.html">Términos de Servicio</a><a href="mailto:soporte@araniosoft.com">Contacto</a><a href="../../blog/">Blog</a><a href="https://araniosoft.com/">Araniosoft</a></div><p class="fc">&copy; 2026 <a href="https://araniosoft.com/">Araniosoft</a>. Todos los derechos reservados.</p></div></footer>
+<script>
+(function(){
+var $=function(i){return document.getElementById(i)},K=[['nec',50],['aho',20],['des',20],['deu',10]],per='mes';
+var money=new Intl.NumberFormat('es-MX',{style:'currency',currency:'MXN',minimumFractionDigits:0,maximumFractionDigits:2});
+function val(i){var v=parseFloat($(i).value.replace(/[^0-9.]/g,''));return v>0?Math.round(v*100):0;}
+function fit(i){$(i).style.width=Math.max(2,$(i).value.length+1)+'ch';}
+function put(i,c){$(i).value=(c%100?(c/100).toFixed(2):String(c/100));fit(i);}
+function guia(){var t=val('c-ing'),s=0;K.forEach(function(k,n){var c=n<3?Math.round(t*k[1]/100/100)*100:Math.max(0,t-s);s+=c;put('c-'+k[0],c);});}
+function calc(){var t=val('c-ing'),s=0;fit('c-ing');K.forEach(function(k){var c=val('c-'+k[0]);s+=c;fit('c-'+k[0]);$('p-'+k[0]).textContent=t?Math.round(c*100/t)+' %':'';});
+ var r=t-s,o=$('o-res'),n=$('o-nota');if(!t){o.textContent='—';n.textContent='Escribe tu ingreso';o.style.color='#fff';return;}
+ o.textContent=(r<0?'−':'')+money.format(Math.abs(r)/100);o.style.color=r===0?'#30D158':r<0?'#FF453A':'#FF9F0A';
+ n.textContent=r===0?'Cada peso de tu '+per+' tiene un destino.':r>0?'Falta darle destino.':'Asignaste más de lo que ganas.';}
+$('c-ing').addEventListener('input',function(){guia();calc();});K.forEach(function(k){$('c-'+k[0]).addEventListener('input',calc);});
+document.querySelectorAll('#calc .seg button').forEach(function(b){b.addEventListener('click',function(){per=b.dataset.p;document.querySelectorAll('#calc .seg button').forEach(function(o){o.setAttribute('aria-pressed',o===b)});calc();});});
+guia();calc();
+})();
+</script>
 </body>
 </html>

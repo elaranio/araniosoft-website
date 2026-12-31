@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Cómo controlar tus gastos mensuales sin hojas de cálculo | ZeroBudget</title>
-<meta name="description" content="Un método simple para controlar tus gastos mensuales: registra cada gasto, ponle categoría y compáralo contra tu presupuesto.">
+<title>Cómo organizar y controlar tus gastos mensuales, con ejemplo | ZeroBudget</title>
+<meta name="description" content="Cómo organizar tus gastos del mes o de la quincena paso a paso, con un ejemplo en pesos, gastos hormiga y si te conviene Excel, libreta o app.">
 <link rel="canonical" href="https://araniosoft.com/zeroBudget/blog/controlar-gastos-mensuales/">
 <link rel="alternate" hreflang="es" href="https://araniosoft.com/zeroBudget/blog/controlar-gastos-mensuales/">
 <link rel="alternate" hreflang="en" href="https://araniosoft.com/en/zeroBudget/blog/controlar-gastos-mensuales/">
@@ -13,35 +13,130 @@
 <link rel="alternate" hreflang="ja" href="https://araniosoft.com/ja/zeroBudget/blog/controlar-gastos-mensuales/">
 <link rel="alternate" hreflang="ko" href="https://araniosoft.com/ko/zeroBudget/blog/controlar-gastos-mensuales/">
 <link rel="alternate" hreflang="x-default" href="https://araniosoft.com/zeroBudget/blog/controlar-gastos-mensuales/">
-<meta property="og:title" content="Cómo controlar tus gastos mensuales sin hojas de cálculo | ZeroBudget">
-<meta property="og:description" content="Un método simple para controlar tus gastos mensuales: registra cada gasto, ponle categoría y compáralo contra tu presupuesto.">
+<meta property="og:title" content="Cómo organizar y controlar tus gastos mensuales, con ejemplo | ZeroBudget">
+<meta property="og:description" content="Cómo organizar tus gastos del mes o de la quincena paso a paso, con un ejemplo en pesos, gastos hormiga y si te conviene Excel, libreta o app.">
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://araniosoft.com/zeroBudget/blog/controlar-gastos-mensuales/">
 <meta property="og:image" content="https://araniosoft.com/zeroBudget/screenshots/es/heatmap.png?v=4">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Cómo controlar tus gastos mensuales sin hojas de cálculo", "description": "Un método simple para controlar tus gastos mensuales: registra cada gasto, ponle categoría y compáralo contra tu presupuesto.", "inLanguage": "es", "datePublished": "2026-10-12", "dateModified": "2026-10-12", "author": {"@type": "Organization", "name": "Araniosoft", "url": "https://araniosoft.com"}, "publisher": {"@type": "Organization", "name": "Araniosoft", "url": "https://araniosoft.com"}, "mainEntityOfPage": "https://araniosoft.com/zeroBudget/blog/controlar-gastos-mensuales/"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Cómo organizar y controlar tus gastos mensuales", "description": "Cómo organizar tus gastos del mes o de la quincena paso a paso, con un ejemplo en pesos, gastos hormiga y si te conviene Excel, libreta o app.", "inLanguage": "es", "datePublished": "2026-10-12", "dateModified": "2026-12-31", "author": {"@type": "Organization", "name": "Araniosoft", "url": "https://araniosoft.com"}, "publisher": {"@type": "Organization", "name": "Araniosoft", "url": "https://araniosoft.com"}, "mainEntityOfPage": "https://araniosoft.com/zeroBudget/blog/controlar-gastos-mensuales/"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Cómo puedo organizar mis gastos mensuales?", "acceptedAnswer": {"@type": "Answer", "text": "Aparta primero los gastos fijos, como renta y servicios. Después ponle un tope a cada categoría variable, incluye el ahorro como si fuera un pago más y registra cada gasto el mismo día. Revisa una vez por semana cuánto te queda en cada categoría."}}, {"@type": "Question", "name": "¿Cómo organizo mis gastos si me pagan por quincena?", "acceptedAnswer": {"@type": "Answer", "text": "Haz una lista de los pagos del mes con su fecha y repártelos entre las dos quincenas. Si la renta cae en la primera, pasa los gustos y otros pagos a la segunda. Cada quincena debe quedar repartida por completo."}}, {"@type": "Question", "name": "¿Qué son los gastos hormiga?", "acceptedAnswer": {"@type": "Answer", "text": "Son compras pequeñas y frecuentes que por separado no se notan, como un café, una comisión o un envío. Un gasto de $55 que haces 20 veces al mes son $1,100."}}, {"@type": "Question", "name": "¿Cuánto debería gastar en cada cosa?", "acceptedAnswer": {"@type": "Answer", "text": "No hay un número correcto para todos. Una guía común es 50 % en necesidades, 20 % en ahorro, 20 % en deseos y 10 % en deudas. Úsala para empezar y ajústala con lo que de verdad gastas."}}, {"@type": "Question", "name": "¿Puedo controlar mis gastos sin conectar mi banco?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. Puedes anotarlos en una libreta, en una hoja de cálculo o en una app que no pida tus claves. ZeroBudget nunca se conecta a tu banco: registras tus gastos y los datos se quedan en tu iPhone."}}]}</script>
 <link rel="stylesheet" href="../blog.css?v=5">
+<style>
+.zb{--g1:#1c1c1e;--g2:#2c2c2e;--sep:rgba(255,255,255,.08);--acc:#30D158;--org:#FF9F0A;font-family:-apple-system,"SF Pro Text",sans-serif;background:#000;border-radius:30px;padding:14px;margin:28px 0;border:1px solid var(--line)}
+.zb .card{background:var(--g2);border-radius:20px;margin:10px 0;overflow:hidden}
+.zb .r{display:flex;align-items:center;gap:12px;padding:14px 16px;min-height:56px}
+.zb .r+.r{border-top:1px solid var(--sep)}
+.zb .ic{flex:none;width:30px;height:30px;border-radius:50%;display:flex;align-items:center;justify-content:center}
+.zb .ic svg{width:17px;height:17px;fill:none;stroke:#fff;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.zb .lb{flex:1;min-width:0;font-size:17px;color:#fff;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.zb input{font:inherit;font-size:17px;color:var(--acc);background:transparent;border:0;text-align:right;width:6.5em;min-width:0;padding:0;outline:none;color-scheme:dark}
+.zb input:focus{text-decoration:underline}
+.zb input[type=number]{-moz-appearance:textfield}.zb input::-webkit-inner-spin-button{display:none}
+.zb .seg{display:flex;gap:4px;background:#000;border-radius:999px;padding:4px;margin:0 16px 14px}
+.zb .seg button{flex:1;font:inherit;font-size:15px;font-weight:600;color:#8e8e93;background:transparent;border:0;border-radius:999px;padding:8px 0;min-width:0;cursor:pointer}
+.zb .seg button[aria-pressed=true]{color:var(--acc);background:var(--g2);box-shadow:inset 0 0 0 1px rgba(255,255,255,.12)}
+.zb .big{padding:16px}
+.zb .big .t{display:flex;justify-content:space-between;align-items:baseline;gap:12px;font-size:21px;font-weight:600;color:#fff}
+.zb .big .t b{font-size:24px}
+.zb .big .s{font-size:16px;color:#d1d1d6;margin-top:4px}
+.zb .big .s em{font-style:normal;color:var(--org)}
+.zb .v{font-size:17px;color:#fff;text-align:right;white-space:nowrap}
+.zb .sub{display:flex;align-items:center;gap:8px;padding:4px 16px 4px 60px;font-size:14px;color:#aeaeb2}
+.zb .sub .tx{flex:1;min-width:0}
+.zb .sub .dot{width:14px;height:14px;min-width:14px;box-sizing:border-box;border:1.6px solid var(--org);border-radius:50%;flex:none}
+.zb details{background:transparent;border:0;padding:0;margin:0}
+.zb summary{list-style:none;display:flex;align-items:center;gap:12px;padding:14px 16px;cursor:pointer;font-weight:400}
+.zb summary::-webkit-details-marker{display:none}
+.zb summary .chev{transition:transform .2s;flex:none}
+.zb details[open] .chev{transform:rotate(90deg)}
+.zb details .list{padding:0 0 12px}
+.zb .note{font-size:13px!important;color:#8e8e93!important;margin:10px 6px 2px!important;line-height:1.5}
+.ex{width:100%;border-collapse:collapse;margin:16px 0 24px;font-size:16px}
+.ex th,.ex td{text-align:left;padding:10px 8px;border-bottom:1px solid var(--line);color:#d2d2d7}
+.ex th{color:var(--text)}
+.wrap{overflow-x:auto}
+main>details{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 20px;margin:10px 0}
+main>details summary{cursor:pointer;font-weight:600;font-size:17px}
+main>details p{margin:12px 0 0!important}
+.ex td.n,.ex th.n{text-align:right}.ex td.n{white-space:nowrap}
+.ex tr.t td{color:var(--text);font-weight:600}
+.zb .hint{font-size:15px;color:#d1d1d6;padding:0 16px 14px}
+@media(max-width:560px){.ex{font-size:15px}.ex th,.ex td{padding:10px 5px}}
+</style>
 </head>
 <body>
-<nav class="nav"><a class="nav-logo" href="../../"><img src="../../logo.png?v=3" alt="ZeroBudget">ZeroBudget</a><div class="nav-links"><a class="t" href="../../blog/">Blog</a><a class="nav-cta" href="https://apps.apple.com/mx/app/zerobudget/id6759937538">Descargar</a></div></nav>
-<header class="hero"><p class="eyebrow">Guía ZeroBudget</p><h1>Cómo controlar tus gastos mensuales sin hojas de cálculo</h1><p class="lead">Controlar los gastos mensuales no requiere una hoja de cálculo complicada. Lo importante es registrar a tiempo y comparar contra un presupuesto.</p></header>
+<nav class="nav"><a class="nav-logo" href="../../"><img src="../../logo.png?v=3" alt="ZeroBudget">ZeroBudget</a><div class="nav-links"><a class="t" href="../../blog/">Blog</a><a class="nav-cta" href="https://apps.apple.com/mx/app/zerobudget/id6759937538?pt=128610585&amp;ct=web-gastos&amp;mt=8">Descargar</a></div></nav>
+<header class="hero"><p class="eyebrow">Guía ZeroBudget</p><h1>Cómo organizar y controlar tus gastos mensuales</h1><p class="lead">Qué separar primero, cómo repartir cada quincena y qué hacer cuando una categoría se pasa. Con un ejemplo completo en pesos.</p></header>
 <main>
+<p><strong>En corto:</strong> separa lo que ya sabes que vas a pagar, ponle un tope a lo demás, anota cada gasto el mismo día y revisa una vez por semana. No necesitas una hoja complicada; necesitas saber cuánto te queda en cada categoría <em>antes</em> de gastar.</p>
 
-<h2>Un método en cuatro hábitos</h2>
+<h2>Primero, separa tus gastos en tres grupos</h2>
+<div class="wrap"><table class="ex"><tr><th>Grupo</th><th>Qué es</th><th>Ejemplos</th></tr>
+<tr><td><strong>Fijos</strong></td><td>Llegan cada mes y casi no cambian</td><td>Renta, internet, colegiatura, suscripciones</td></tr>
+<tr><td><strong>Variables</strong></td><td>Los necesitas, pero tú decides cuánto</td><td>Súper, gasolina, luz, farmacia</td></tr>
+<tr><td><strong>Gustos</strong></td><td>Puedes moverlos o quitarlos sin problema</td><td>Restaurantes, ropa, salidas, apps</td></tr>
+</table></div>
+<p>El orden importa: los fijos se apartan primero, porque no se negocian. Lo que queda es lo que de verdad puedes organizar.</p>
+
+<h2>El método, en cuatro hábitos</h2>
 <ol>
-<li><strong>Registra el gasto el mismo día.</strong> Esperar a fin de mes hace que se te olviden los gastos pequeños.</li>
-<li><strong>Ponle categoría.</strong> Sin categorías no sabes en qué se va el dinero.</li>
-<li><strong>Compara contra tu presupuesto.</strong> Un total sin referencia no dice si vas bien o mal.</li>
-<li><strong>Revisa una vez por semana.</strong> Cinco minutos bastan para detectar una categoría que se pasa.</li>
+<li><strong>Registra el gasto el mismo día.</strong> Si esperas a fin de mes, se te olvidan los pequeños, que son los que más sorprenden.</li>
+<li><strong>Ponle categoría.</strong> «Gasté $14,000» no te dice nada. «Gasté $4,800 en restaurantes» sí.</li>
+<li><strong>Compáralo contra un tope.</strong> Un total sin referencia no te dice si vas bien o mal. Si no tienes un tope, empieza con lo que gastaste el mes pasado.</li>
+<li><strong>Revisa una vez por semana.</strong> A mitad de mes todavía puedes corregir. El día 30 ya sólo te enteras.</li>
 </ol>
-<h2>Gastos que se repiten</h2>
-<p>La renta, las suscripciones y los servicios se repiten cada mes. En ZeroBudget los programas una sola vez como recurrentes y se registran solos con la frecuencia que elijas, desde semanal hasta anual.</p>
-<h2>Verlo de un vistazo</h2>
-<p>El Heatmap de ZeroBudget pinta cada categoría con un color según qué tanto de su presupuesto llevas gastado. Una categoría en rojo ya rebasó lo planeado, y eso se ve sin tener que leer ninguna tabla.</p>
-<p>Todo funciona sin conexión y sin crear una cuenta, así que tus gastos se quedan en tu iPhone.</p>
-<img class="shot" src="../../screenshots/es/heatmap.png?v=4" alt="Heatmap de gastos de ZeroBudget con categorías en colores" loading="lazy">
 
-<div class="cta"><h3>Pruébalo en tu iPhone</h3><p>Gratis para empezar. Los primeros 30 días incluyen todas las funciones Pro, sin tarjeta y sin cuentas: tus datos se quedan en tu teléfono.</p><a class="badge" href="https://apps.apple.com/mx/app/zerobudget/id6759937538"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.08-.7.74-1.07 1.31-2.9 1.23-.14-1.13.42-2.28 1-2.81"/></svg><span><small>Descárgala en</small><b>App Store</b></span></a></div><h2>Sigue leyendo</h2>
-<ul class="more"><li><a href="../presupuesto-base-cero/">Cómo hacer un presupuesto base cero</a></li><li><a href="../organizar-tarjetas-de-credito/">Cómo organizar varias tarjetas de crédito</a></li><li><a href="../controlar-meses-sin-intereses/">Cómo controlar tus meses sin intereses</a></li><li><a href="../../controlar-gastos-iphone/">App para controlar gastos en iPhone sin conectar tu banco</a></li></ul>
+<h2>Ejemplo: cómo organizar tus gastos por quincena</h2>
+<p>Si te pagan cada quincena, el error más común es cargar todos los pagos a la primera. Este ejemplo reparte $18,000 al mes en dos quincenas de $9,000:</p>
+<div class="wrap"><table class="ex"><tr><th>Categoría</th><th class="n">1.ª quincena</th><th class="n">2.ª quincena</th><th class="n">Mes</th></tr>
+<tr><td>Renta</td><td class="n">$5,500</td><td class="n">—</td><td class="n">$5,500</td></tr>
+<tr><td>Luz, agua e internet</td><td class="n">—</td><td class="n">$1,300</td><td class="n">$1,300</td></tr>
+<tr><td>Súper</td><td class="n">$1,500</td><td class="n">$1,500</td><td class="n">$3,000</td></tr>
+<tr><td>Transporte</td><td class="n">$700</td><td class="n">$700</td><td class="n">$1,400</td></tr>
+<tr><td>Pago de tarjeta</td><td class="n">—</td><td class="n">$2,500</td><td class="n">$2,500</td></tr>
+<tr><td>Ahorro</td><td class="n">$900</td><td class="n">$1,500</td><td class="n">$2,400</td></tr>
+<tr><td>Gustos</td><td class="n">$400</td><td class="n">$1,500</td><td class="n">$1,900</td></tr>
+<tr class="t"><td>Total</td><td class="n">$9,000</td><td class="n">$9,000</td><td class="n">$18,000</td></tr>
+</table></div>
+<p>Fíjate en dos cosas. La quincena de la renta es apretada, y por eso los gustos bajan ahí y suben en la otra. Y el ahorro está en la lista como un pago más, no como «lo que sobre».</p>
+<p>¿Los números no te cuadran a cero? En la guía de <a href="../presupuesto-base-cero/">presupuesto base cero</a> hay una calculadora para repartir tu ingreso.</p>
+
+<h2>Gastos hormiga: ejemplos y cómo calcularlos</h2>
+<p>Un gasto hormiga es una compra pequeña que se repite tanto que al mes pesa. Ninguna parece importante por separado. Para verla, multiplícala:</p>
+<div class="wrap"><table class="ex"><tr><th>Gasto</th><th class="n">Cada vez</th><th class="n">Veces al mes</th><th class="n">Al mes</th></tr>
+<tr><td>Café camino al trabajo</td><td class="n">$55</td><td class="n">20</td><td class="n">$1,100</td></tr>
+<tr><td>Comisión del cajero de otro banco</td><td class="n">$35</td><td class="n">4</td><td class="n">$140</td></tr>
+<tr><td>Envío de comida a domicilio</td><td class="n">$45</td><td class="n">8</td><td class="n">$360</td></tr>
+<tr><td>Refresco y botana</td><td class="n">$40</td><td class="n">12</td><td class="n">$480</td></tr>
+<tr class="t"><td>Total</td><td class="n"></td><td class="n"></td><td class="n">$2,080</td></tr>
+</table></div>
+<p>Son precios de ejemplo; pon los tuyos. La idea no es dejar el café. Es decidir cuál de esos gastos sí quieres y cuál ni recordabas.</p>
+
+<h2>Qué hacer cuando una categoría se pasa</h2>
+<ul>
+<li><strong>Si faltan pocos días:</strong> toma el dinero de otra categoría y anótalo. Lo que no conviene es dejar el hueco sin dueño, porque suele terminar en la tarjeta.</li>
+<li><strong>Si se pasó por algo único</strong> (una llanta, un doctor): no cambies tu presupuesto. Crea una categoría de imprevistos y guárdale un poco cada mes.</li>
+<li><strong>Si se pasa dos o tres meses seguidos:</strong> el tope está mal, no tú. Súbelo y baja otra categoría.</li>
+</ul>
+
+<h2>¿Excel, libreta o app?</h2>
+<div class="wrap"><table class="ex"><tr><th>Opción</th><th>Te conviene si…</th><th>Lo que cuesta trabajo</th></tr>
+<tr><td><strong>Libreta</strong></td><td>Estás empezando y quieres algo sin configurar</td><td>Sumar por categoría y buscar gastos viejos</td></tr>
+<tr><td><strong>Excel o Google Sheets</strong></td><td>Te gusta armar tus propias tablas y gráficas</td><td>Anotar desde el teléfono, en el momento en que gastas</td></tr>
+<tr><td><strong>App</strong></td><td>Quieres anotar en segundos y que las sumas salgan solas</td><td>Elegir una y revisar qué hace con tus datos</td></tr>
+</table></div>
+<p>La mejor es la que sigas usando en marzo. Si ya tienes una hoja que te funciona, no la cambies. Si la abandonas cada mes, casi siempre es porque anotar cuesta mucho, no por falta de disciplina.</p>
+
+<h2 id="zerobudget">Cómo lo hace ZeroBudget</h2>
+<p>ZeroBudget es una app para iPhone. Anotas el monto, la categoría y con qué pagaste, y antes de guardar ya ves cuánto te queda en esa categoría. Los pagos que se repiten, como la renta, los programas una vez y se registran solos.</p>
+<p>El <strong>Heatmap</strong> pinta cada categoría según qué tanto de su presupuesto llevas: verde si vas bien, amarillo desde el 80 % y rojo si ya te pasaste. Entre más grande el bloque, más dinero se fue ahí.</p>
+<img class="shot" src="../../screenshots/es/heatmap.png?v=4" alt="Heatmap de gastos de ZeroBudget: cada categoría en verde, amarillo o rojo según su presupuesto" loading="lazy">
+<p>Funciona sin conexión, sin crear cuenta y sin conectar tu banco, así que tus gastos se quedan en tu iPhone.</p>
+
+<h2>Preguntas frecuentes</h2>
+<details><summary>¿Cómo puedo organizar mis gastos mensuales?</summary><p>Aparta primero los gastos fijos, como renta y servicios. Después ponle un tope a cada categoría variable, incluye el ahorro como si fuera un pago más y registra cada gasto el mismo día. Revisa una vez por semana cuánto te queda en cada categoría.</p></details><details><summary>¿Cómo organizo mis gastos si me pagan por quincena?</summary><p>Haz una lista de los pagos del mes con su fecha y repártelos entre las dos quincenas. Si la renta cae en la primera, pasa los gustos y otros pagos a la segunda. Cada quincena debe quedar repartida por completo.</p></details><details><summary>¿Qué son los gastos hormiga?</summary><p>Son compras pequeñas y frecuentes que por separado no se notan, como un café, una comisión o un envío. Un gasto de $55 que haces 20 veces al mes son $1,100.</p></details><details><summary>¿Cuánto debería gastar en cada cosa?</summary><p>No hay un número correcto para todos. Una guía común es 50 % en necesidades, 20 % en ahorro, 20 % en deseos y 10 % en deudas. Úsala para empezar y ajústala con lo que de verdad gastas.</p></details><details><summary>¿Puedo controlar mis gastos sin conectar mi banco?</summary><p>Sí. Puedes anotarlos en una libreta, en una hoja de cálculo o en una app que no pida tus claves. ZeroBudget nunca se conecta a tu banco: registras tus gastos y los datos se quedan en tu iPhone.</p></details>
+
+<div class="cta"><h3>Pruébalo en tu iPhone</h3><p>Gratis para empezar. Los primeros 30 días incluyen todas las funciones Pro, sin tarjeta y sin cuentas: tus datos se quedan en tu teléfono.</p><a class="badge" href="https://apps.apple.com/mx/app/zerobudget/id6759937538?pt=128610585&amp;ct=web-gastos&amp;mt=8"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.08-.7.74-1.07 1.31-2.9 1.23-.14-1.13.42-2.28 1-2.81"/></svg><span><small>Descárgala en</small><b>App Store</b></span></a></div><h2>Sigue leyendo</h2>
+<ul class="more"><li><a href="../presupuesto-base-cero/">Presupuesto base cero: qué es, ejemplo y calculadora</a></li><li><a href="../organizar-tarjetas-de-credito/">Fecha de corte y fecha de pago: cómo organizar tus tarjetas</a></li><li><a href="../controlar-meses-sin-intereses/">Meses sin intereses: cómo funcionan</a></li><li><a href="../apps-gastos-msi-mexico/">Comparativa: apps para controlar gastos y MSI en México</a></li></ul>
 </main>
 <footer><div class="fi"><div class="fl"><a href="../../privacy.html">Política de Privacidad</a><a href="../../terms.html">Términos de Servicio</a><a href="mailto:soporte@araniosoft.com">Contacto</a><a href="../../blog/">Blog</a><a href="https://araniosoft.com/">Araniosoft</a></div><p class="fc">&copy; 2026 <a href="https://araniosoft.com/">Araniosoft</a>. Todos los derechos reservados.</p></div></footer>
 </body>
