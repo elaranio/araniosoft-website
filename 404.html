@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
-<script>(function(){var p=location.pathname,q=p.toLowerCase().split('/').map(function(s){return s==='zerobudget'?'zeroBudget':s}).join('/');var m=/^\/(pt|ja|ko)\/?$/.exec(q);if(m)q='/'+m[1]+'/zeroBudget/';if(/^\/es(\/|$)/.test(q))q=q.replace(/^\/es\/?/,'/');if(q!==p)location.replace(q+location.search+location.hash);})()</script>
+<script>(function(){var p=location.pathname,q=p.toLowerCase().split('/').map(function(s){return s==='zerobudget'?'zeroBudget':s}).join('/');var m=/^\/(pt|ja|ko)\/?$/.exec(q);if(m)q='/'+m[1]+'/zeroBudget/';if(/^\/es(\/|$)/.test(q))q=q.replace(/^\/es\/?/,'/');q=q.replace(/^[\/\\]+/,'/');if(q!==p)location.replace(location.origin+q+location.search+location.hash);})()</script>
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
