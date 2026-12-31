@@ -2,7 +2,6 @@
 <html lang="es">
 <head>
     <meta charset="UTF-8">
-    <script>(function(){var l=(navigator.language||'').toLowerCase();var s=l.split('-')[0];if(s==='en')location.replace('/en/zeroBudget/');else if(s==='fr')location.replace('/fr/zeroBudget/');else if(s==='pt'||l==='pt-br')location.replace('/pt/zeroBudget/');else if(s==='ja')location.replace('/ja/zeroBudget/');else if(s==='ko')location.replace('/ko/zeroBudget/');})()</script>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="apple-itunes-app" content="app-id=6759937538">
     <title>ZeroBudget: Mis gastos diarios | Registro, presupuesto y ahorro</title>
@@ -612,6 +611,7 @@
     text-decoration: none;
     transition: color 0.2s;
   }
+  .footer-lang span { font-size: 13px; color: var(--apple-text); }
   .footer-links a:hover { color: var(--apple-text); }
   .footer-copy { font-size: 13px; color: var(--apple-muted); }
   .footer-copy a { color: var(--apple-muted); text-decoration: none; }
@@ -1157,6 +1157,7 @@
         <a href="blog/">Blog</a>
         <a href="../">Araniosoft</a>
       </div>
+      <div class="footer-links footer-lang"><span aria-current="page">Español</span> <a href="/en/zeroBudget/" hreflang="en" lang="en">English</a> <a href="/fr/zeroBudget/" hreflang="fr" lang="fr">Français</a> <a href="/pt/zeroBudget/" hreflang="pt-BR" lang="pt-BR">Português</a> <a href="/ja/zeroBudget/" hreflang="ja" lang="ja">日本語</a> <a href="/ko/zeroBudget/" hreflang="ko" lang="ko">한국어</a></div>
       <p class="footer-copy">&copy; 2026 <a href="../">Araniosoft</a>. Todos los derechos reservados.</p>
     </div>
   </footer>
@@ -1254,5 +1255,6 @@
     });
   </script>
 
+<script>(function(){var o={en:['/en/zeroBudget/','View this page in English'],fr:['/fr/zeroBudget/','Voir cette page en français'],pt:['/pt/zeroBudget/','Ver esta página em português'],ja:['/ja/zeroBudget/','日本語で見る'],ko:['/ko/zeroBudget/','한국어로 보기']}[(navigator.language||'').toLowerCase().split('-')[0]];if(!o)return;var a=document.createElement('a');a.href=o[0];a.textContent=o[1]+' →';a.style.cssText='position:fixed;left:50%;bottom:20px;transform:translateX(-50%);z-index:60;padding:13px 22px;border-radius:999px;background:#1e7a46;color:#fff;font:600 15px/1.2 -apple-system,BlinkMacSystemFont,sans-serif;text-decoration:none;white-space:nowrap;box-shadow:0 6px 20px rgba(0,0,0,.25)';document.body.appendChild(a);})()</script>
 </body>
 </html>
