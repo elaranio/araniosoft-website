@@ -4,6 +4,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="apple-itunes-app" content="app-id=6759937538">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
     <title>App para Controlar Gastos e Orçamento Pessoal | ZeroBudget</title>
     <meta name="description" content="Gerencie seus gastos, orçamento pessoal, cartões de crédito e compras parceladas. O ZeroBudget funciona sem contas e sem servidores. Baixe grátis.">
     <link rel="canonical" href="https://araniosoft.com/pt/zeroBudget/">
@@ -689,6 +692,15 @@
       0 0 0 9.5px #c8c8c8;
   }
     
+  /* ─── GUÍAS ────────────────────────────────────────────────── */
+  .guides-section { padding: 0 24px 120px; background: var(--apple-black); }
+  .guides-grid { max-width: 960px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; }
+  .guide-card { display: flex; flex-direction: column; gap: 8px; padding: 24px; border: 1px solid rgba(255,255,255,.12); border-radius: 20px; background: #111113; color: var(--apple-text); text-decoration: none; transition: border-color .2s; }
+  .guide-card:hover { border-color: #34D399; }
+  .guide-card strong { font-size: 19px; line-height: 1.3; letter-spacing: -.01em; }
+  .guide-card span { font-size: 15px; line-height: 1.5; color: var(--apple-muted); }
+  .guides-all { display: block; margin-top: 28px; text-align: center; color: #34D399; font-size: 16px; font-weight: 600; text-decoration: none; }
+
   /* ─── FAQ ──────────────────────────────────────────────────── */
   .faq-section { padding: 120px 24px; background: var(--apple-black); }
   .faq-inner { max-width: 820px; margin: 0 auto; }
@@ -1129,6 +1141,22 @@
         <div class="faq-answer">Sim. As compras parceladas aparecem mês a mês, o app avisa o fechamento e o vencimento dos cartões e você pode reservar uma categoria do orçamento para pagar dívidas. Também divide despesas com outras pessoas.</div>
       </details>
     </div>
+  </section>
+
+  <!-- ─── GUÍAS ─────────────────────────────────────────────────── -->
+  <section class="guides-section">
+    <div class="faq-header">
+      <h2 class="faq-title">Guias para organizar seu dinheiro</h2>
+      <p class="faq-subtitle">Práticos e com exemplos.</p>
+    </div>
+    <div class="guides-grid">
+      <a class="guide-card" href="/pt/zeroBudget/blog/controlar-gastos-mensuales/"><strong>Como controlar seus gastos mensais</strong><span>Um método simples para saber para onde vai o seu dinheiro todo mês.</span></a>
+      <a class="guide-card" href="/pt/zeroBudget/blog/organizar-tarjetas-de-credito/"><strong>Como organizar vários cartões de crédito</strong><span>Datas de fechamento, vencimentos e saldo de cada cartão em um só lugar.</span></a>
+      <a class="guide-card" href="/pt/zeroBudget/blog/controlar-meses-sin-intereses/"><strong>Compra parcelada no cartão: como funciona</strong><span>Em qual fatura cai a primeira parcela, parcelamento online e calculadora de parcelas.</span></a>
+      <a class="guide-card" href="/pt/zeroBudget/blog/presupuesto-base-cero/"><strong>Como fazer um orçamento base zero</strong><span>Dê uma função a cada real da sua renda antes de o mês começar, em 5 passos.</span></a>
+      <a class="guide-card" href="/pt/zeroBudget/controlar-gastos-iphone/"><strong>App para controlar gastos no iPhone sem conectar o banco</strong><span>O que verificar antes de escolher um app e por que importa onde ficam seus dados.</span></a>
+    </div>
+    <a class="guides-all" href="/pt/zeroBudget/blog/">Ver todos os guias →</a>
   </section>
 
   <!-- ─── CTA ───────────────────────────────────────────────────── -->

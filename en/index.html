@@ -3,6 +3,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
     <title>Araniosoft — iOS Apps that respect your privacy</title>
     <meta name="description" content="Araniosoft builds private, 100% offline iOS apps. ZeroBudget: personal finance management with no servers or user accounts.">
     <link rel="canonical" href="https://araniosoft.com/en/">
@@ -95,13 +98,17 @@
         .app-desc { color: var(--muted); font-size: 0.95rem; }
         .badge-row { display: flex; gap: 0.5rem; justify-content: center; margin-top: 1rem; }
         .badge { font-size: 0.7rem; font-weight: 600; padding: 3px 10px; border-radius: 20px; background: var(--accent); color: white; }
+        .guides { margin-top: 2.5rem; text-align: left; }
+        .guides h2 { font-size: 1.1rem; margin-bottom: 0.75rem; text-align: center; }
+        .guides a { display: block; padding: 0.8rem 1rem; margin-top: 0.5rem; background: var(--card); border: 1px solid var(--border); border-radius: 12px; color: var(--text); text-decoration: none; font-size: 0.95rem; line-height: 1.4; }
+        .guides a:hover { border-color: var(--accent); }
         .footer { margin-top: 3rem; color: var(--muted); font-size: 0.8rem; }
         .footer a { color: var(--accent); text-decoration: none; }
     </style>
 </head>
 <body>
     <div class="container">
-        <div class="brand">Araniosoft</div>
+        <h1 class="brand">Araniosoft</h1>
         <p class="tagline">Apps that respect your privacy</p>
 
         <a href="zeroBudget/" class="app-card">
@@ -114,6 +121,8 @@
                 <span class="badge">Free</span>
             </div>
         </a>
+
+        <nav class="guides"><h2>Guides to organize your money</h2><a href="/en/zeroBudget/blog/controlar-gastos-mensuales/">How to track your monthly expenses</a><a href="/en/zeroBudget/blog/organizar-tarjetas-de-credito/">How to organize your credit cards</a><a href="/en/zeroBudget/blog/controlar-meses-sin-intereses/">How to keep track of interest-free installments</a><a href="/en/zeroBudget/blog/presupuesto-base-cero/">How to build a zero-based budget</a><a href="/en/zeroBudget/controlar-gastos-iphone/">Budget app for iPhone without a bank connection</a></nav>
 
         <div class="footer">
             <p style="margin-bottom: 0.5rem; word-spacing: 0.6em;"><a href="/" hreflang="es" lang="es">Español</a> <span aria-current="page">English</span> <a href="/fr/" hreflang="fr" lang="fr">Français</a></p>
